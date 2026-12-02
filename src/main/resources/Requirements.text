@@ -1,0 +1,8 @@
+Demonstrating @Qualifier:
+    Now suppose your application has a requirement:
+    - Default payment should use Razorpay.
+    - International payments should use PayPal.
+    - Subscription payments should use Stripe.
+    You cannot rely on @Primary for every scenario.
+
+    This is where @Qualifier becomes useful.
