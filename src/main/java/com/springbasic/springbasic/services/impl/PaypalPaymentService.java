@@ -5,7 +5,7 @@ import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Service;
 
 @Service("paypal")
-
+@Primary // this is second @Primary annotation to validate that to validate that we can use more the one @Primary annotation of same type bean but here we have restriction spring will get confuse so we have to use @Qualifiers
 public class PaypalPaymentService implements PaymentService {
 
     @Override
